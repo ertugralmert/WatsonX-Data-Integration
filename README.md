@@ -180,19 +180,6 @@ Hassas bilgi tespit edilirse ilgili dosya repodan kaldırılmalı ve gerekiyorsa
 
 ---
 
-## Hedef Kitle
-
-Bu demo paketi aşağıdaki kişiler için faydalı olabilir:
-
-* DataStage öğrenmeye başlayanlar
-* ETL/ELT geliştiricileri
-* Teknik satış ve pre-sales ekipleri
-* Müşteri eğitimleri hazırlayan ekipler
-* Hands-on DataStage eğitimi yapanlar
-* Demo ortamı hazırlayan teknik ekipler
-
----
-
 ## Sorumluluk Reddi
 
 Bu repo resmi bir IBM ürün paketi değildir.
